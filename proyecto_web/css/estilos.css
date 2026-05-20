@@ -1,0 +1,120 @@
+/*Estilo general*/
+html, body {
+    height: 100%;
+    margin: 0; /* 🔥 importante */
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+/*Forms */
+form {
+    max-width: 400px; /* 🔥 mejor tamaño */
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/*Estilo de los inputs*/
+input, select, textarea {
+    padding: 10px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+/*Botones*/
+button, input[type="submit"] {
+    padding: 12px;
+    background: #27ae60;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover, input[type="submit"]:hover {
+    background: #219150;
+}
+
+/*Tablas*/
+table {
+    border-collapse: collapse;
+    width: 100%;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th {
+    background: #27ae60;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+/*Enlaces*/
+a {
+    color: #2980b9;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/*Responsive*/
+@media (max-width: 600px) {
+    body {
+        margin: 0;
+    }
+
+    form {
+        width: 100%;
+    }
+
+    table {
+        font-size: 14px;
+    }
+}
+
+/* 🔥 LAYOUT LOGIN */
+.contenedor {
+    display: flex;
+    height: 100vh;
+}
+
+/* LADO IZQUIERDO (imagen corporativa) */
+.izquierda {
+    width: 40%;
+    height: 100vh;
+    display: flex;
+    justify-content: left;
+    align-items: left;
+}
+
+/* imagen dentro */
+.izquierda img {
+    width: 70%;
+    max-width: 300px;
+}
+
+/* LADO DERECHO (formulario) */
+.derecha {
+    width: 60%;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+}
